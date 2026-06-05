@@ -1,4 +1,15 @@
+## ⚠️ Temporary Service Outage
+
+The application servers for this project are currently offline due to technical issues.
+
+We are working to resolve the problem as soon as possible. Thank you for your patience and understanding.
+
+Sorry for the inconvenience.
+
+
+
 # SafeNet AI - Smart Cybersecurity Assistant
+
 
 SafeNet AI is a mobile-first cybersecurity assistant built with Flutter and FastAPI. It helps users scan suspicious links and messages, review risk explanations, chat with an AI assistant, and track scan history in a polished Android experience.
 
